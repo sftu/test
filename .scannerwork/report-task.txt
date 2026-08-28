@@ -2,5 +2,5 @@ projectKey=sonar-demo
 serverUrl=http://localhost:9000
 serverVersion=26.8.0.126808
 dashboardUrl=http://localhost:9000/dashboard?id=sonar-demo
-ceTaskId=4474c410-1ff6-4aa3-974f-4a88356ddb15
-ceTaskUrl=http://localhost:9000/api/ce/task?id=4474c410-1ff6-4aa3-974f-4a88356ddb15
+ceTaskId=7d7163d7-1ca6-4752-a425-2a32299ecf1e
+ceTaskUrl=http://localhost:9000/api/ce/task?id=7d7163d7-1ca6-4752-a425-2a32299ecf1e

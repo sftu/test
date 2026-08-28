@@ -4,7 +4,6 @@ def calculate(a, b):
     print(result)
 
 def another_function():
-    another_unused_variable = 200
     print("Hello")
 
 
